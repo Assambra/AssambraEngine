@@ -58,7 +58,7 @@ Built with awesome open-source libraries including **EnTT**, **Jolt Physics**, *
 
 <!-- DOCUMENT VARIABLE-->
 
-[release-shield]: https://img.shields.io/github/v/release/Assambra/AssambraEngine?style=for-the-badge?include_prereleases
+[release-shield]: https://img.shields.io/github/v/release/Assambra/AssambraEngine?style=for-the-badge&include_prereleases
 [release-url]: https://github.com/Assambra/AssambraEngine/releases
 
 [stars-shield]: https://img.shields.io/github/stars/Assambra/AssambraEngine?style=for-the-badge
