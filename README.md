@@ -1,4 +1,12 @@
 # AssambraEngine
+[![Release][release-shield]][release-url]
+[![Stargazers][stars-shield]][stars-url]
+[![Discord][discord-shield]][discord-url]
+[![Wiki][wiki-shield]][wiki-url]
+[![Issues][issues-shield]][issues-url]
+[![Discussions][discussions-shield]][discussions-url]
+[![Downloads][downloads-shield]][downloads-url]
+[![Unit Tests][tests-shield]][tests-url]
 
 **A lightweight, high-performance 3D Game Engine built from scratch with C++20, .NET 11 (C# 14), EnTT ECS, and Jolt Physics.**
 
@@ -20,7 +28,7 @@ AssambraEngine is designed for fast iteration, minimal memory footprint, zero-GC
 
 ## Roadmap & Status
 
-AssambraEngine is currently in active pre-release development (`v0.1.0` Milestone):
+AssambraEngine is currently in active pre-release development (`v0.2.0` Milestone — `v0.1.0` available now):
 
 - [x] C++20 Core, DirectX 11 RHI, EnTT ECS & automated unit tests
 - [x] Jolt Physics integration (Static, Kinematic, Dynamic, Box/Sphere/Capsule colliders & gizmos)
@@ -47,3 +55,29 @@ AssambraEngine is currently in active pre-release development (`v0.1.0` Mileston
 
 AssambraEngine is proprietary software (public preview releases will be free to use; see `LICENSE` upon first binary release).  
 Built with awesome open-source libraries including **EnTT**, **Jolt Physics**, **Dear ImGui**, **ImGuizmo**, **Assimp**, **nlohmann/json**, and **doctest** — see `THIRD_PARTY_LICENSES.md` for full attributions.
+
+<!-- DOCUMENT VARIABLE-->
+
+[release-shield]: https://img.shields.io/github/v/release/Assambra/AssambraEngine?style=for-the-badge
+[release-url]: https://github.com/Assambra/AssambraEngine/releases
+
+[stars-shield]: https://img.shields.io/github/stars/Assambra/AssambraEngine?style=for-the-badge
+[stars-url]: https://github.com/Assambra/AssambraEngine/stargazers
+
+[discord-shield]: https://img.shields.io/discord/698638538534682644?style=for-the-badge&logo=discord&logoColor=white
+[discord-url]: https://discord.gg/MDmd4dUS5y
+
+[wiki-shield]: https://img.shields.io/badge/wiki-documentation-blue?style=for-the-badge&logo=github
+[wiki-url]: https://github.com/Assambra/AssambraEngine/wiki
+
+[issues-shield]: https://img.shields.io/github/issues/Assambra/AssambraEngine?style=for-the-badge&logo=github
+[issues-url]: https://github.com/Assambra/AssambraEngine/issues
+
+[discussions-shield]: https://img.shields.io/github/discussions/Assambra/AssambraEngine?style=for-the-badge&logo=github
+[discussions-url]: https://github.com/Assambra/AssambraEngine/discussions
+
+[downloads-shield]: https://img.shields.io/github/downloads/Assambra/AssambraEngine/total?style=for-the-badge&logo=github
+[downloads-url]: https://github.com/Assambra/AssambraEngine/releases
+
+[tests-shield]: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Assambra/AssambraEngine/badges/tests-badge.json&style=for-the-badge
+[tests-url]: https://github.com/Assambra/AssambraEngine/releases
