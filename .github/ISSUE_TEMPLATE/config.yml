@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Questions & General Discussion
+    url: https://github.com/Assambra/AssambraEngine/discussions
+    about: Ask questions, share ideas, or show off your test scenes in GitHub Discussions.
+  - name: 🎮 Join the AssambraEngine Discord
+    url: https://discord.gg/MDmd4dUS5y
+    about: Chat directly with the developer and community for quick help and dev updates.

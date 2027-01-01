@@ -1,0 +1,59 @@
+name: 🐛 Bug Report
+description: Report a crash, rendering glitch, physics issue, or scripting bug in AssambraEngine.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing **AssambraEngine** and reporting this issue! Please fill out the fields below so we can reproduce and fix it quickly.
+
+  - type: dropdown
+    id: version
+    attributes:
+      label: Engine Version
+      description: Which pre-release version are you running?
+      options:
+        - v0.1.0 (Pre-Release)
+        - Other / Latest
+    validations:
+      required: true
+
+  - type: input
+    id: system
+    attributes:
+      label: System Specs (OS, GPU, .NET SDK)
+      description: Helps us track down driver or .NET environment issues.
+      placeholder: "e.g., Windows 11 x64, RTX 4070, .NET 11.0.100"
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly, including what you expected to happen instead.
+      placeholder: "When I attach a Box Collider and press Play, the editor..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Numbered step-by-step instructions to trigger the bug.
+      value: |
+        1. Open AssambraEngine.exe
+        2. Create a new entity in the Hierarchy
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console / Error Output (optional)
+      description: Paste any C# compiler errors or Console log messages here.
+      render: shell
+    validations:
+      required: false

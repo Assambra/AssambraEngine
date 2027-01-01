@@ -1,0 +1,39 @@
+name: ✨ Feature Request / Improvement
+description: Suggest a new editor tool, scripting API, or workflow improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea to make **AssambraEngine** faster, cleaner, or easier to use? Share your suggestion below!
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Engine Area
+      options:
+        - Editor & UI (Viewport, Inspector, Hierarchy, Console)
+        - C# Scripting & Lifecycle
+        - Physics & Colliders
+        - Rendering & Materials
+        - Workflow / Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem or workflow would this improve?
+      description: Explain what you are trying to build or do and what is currently missing or inconvenient.
+      placeholder: "When working with multiple scripts, I would like to..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe how you envision this feature working in the Editor or C# API.
+    validations:
+      required: false
