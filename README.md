@@ -12,6 +12,8 @@
 
 AssambraEngine is designed for fast iteration, minimal memory footprint, zero-GC scripting, and scalable multiplayer games—without launcher bloat, telemetry, or hidden black-box formats.
 
+![AssambraEngine Editor Overview with Scene View, Hierarchy, and Inspector][editor-overview]
+
 ---
 
 ## Key Highlights
@@ -23,6 +25,13 @@ AssambraEngine is designed for fast iteration, minimal memory footprint, zero-GC
   * Clean lifecycle & base classes (`Behavior`, `SceneSystem` for global scene logic without dummy GameObjects, and `EditorWindow` for custom dockable editor tools).
 * **Data-Oriented Architecture:** Powered by **EnTT** (cache-friendly sparse-set ECS) and multi-threaded **Jolt Physics**.
 * **Human-Readable & Git-Friendly:** Plaintext `.scene`, `.prefab`, and `.mat` files—no `.meta` files or opaque GUIDs.
+
+## Preview & Workflow
+
+| Live .NET 11 C# Hot-Reload | Jolt Physics & Collider Gizmos | Modular Inspector & Content Browser |
+| :---: | :---: | :---: |
+| ![Live .NET 11 C# Script Hot-Reload during Play Mode][hot-reload-demo] | ![Jolt Physics 3D Collider Wireframes and Dynamic Lighting][physics-gizmos] | ![Declarative Inspector and Content Browser Workflow][inspector-preview] |
+
 
 ---
 
@@ -45,7 +54,7 @@ AssambraEngine is currently in active pre-release development (`v0.2.0` Mileston
 
 ## Download, Community & Feedback
 
-* **Releases:** Check the [Releases](../../releases) section for pre-built Windows binaries (coming with `v0.1.0`).
+ **Releases:** Check the [Releases](../../releases) section for pre-built Windows **Editor** binaries (`v0.1.0` pre-release available now).
 * **Community:** Join our [Discord Server](https://discord.gg/MDmd4dUS5y) to chat, share feedback, and follow development updates.
 * **Issues & Feature Requests:** Found a bug or have an idea? Open an [Issue](../../issues) or join the [Discussions](../../discussions)!
 
@@ -81,3 +90,8 @@ Built with awesome open-source libraries including **EnTT**, **Jolt Physics**, *
 
 [tests-shield]: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Assambra/AssambraEngine/badges/tests-badge.json&style=for-the-badge
 [tests-url]: https://github.com/Assambra/AssambraEngine/releases
+
+[editor-overview]: docs/images/editor-overview.png
+[hot-reload-demo]: docs/images/hot-reload-demo.gif
+[physics-gizmos]: docs/images/physics-gizmos.png
+[inspector-preview]: docs/images/inspector-preview.png
