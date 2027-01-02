@@ -26,11 +26,13 @@ AssambraEngine is designed for fast iteration, minimal memory footprint, zero-GC
 * **Data-Oriented Architecture:** Powered by **EnTT** (cache-friendly sparse-set ECS) and multi-threaded **Jolt Physics**.
 * **Human-Readable & Git-Friendly:** Plaintext `.scene`, `.prefab`, and `.mat` files—no `.meta` files or opaque GUIDs.
 
+<!--
 ## Preview & Workflow
 
 | Live .NET 11 C# Hot-Reload | Jolt Physics & Collider Gizmos | Modular Inspector & Content Browser |
 | :---: | :---: | :---: |
 | ![Live .NET 11 C# Script Hot-Reload during Play Mode][hot-reload-demo] | ![Jolt Physics 3D Collider Wireframes and Dynamic Lighting][physics-gizmos] | ![Declarative Inspector and Content Browser Workflow][inspector-preview] |
+-->
 
 
 ---
@@ -92,6 +94,8 @@ Built with awesome open-source libraries including **EnTT**, **Jolt Physics**, *
 [tests-url]: https://github.com/Assambra/AssambraEngine/releases
 
 [editor-overview]: docs/images/editor-overview.png
+<!--
 [hot-reload-demo]: docs/images/hot-reload-demo.gif
 [physics-gizmos]: docs/images/physics-gizmos.png
 [inspector-preview]: docs/images/inspector-preview.png
+-->
